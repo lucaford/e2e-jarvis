@@ -1,0 +1,28 @@
+{
+  "name": "e2e-testing-agent",
+  "version": "1.0.0",
+  "description": "Portable E2E testing agent that learns and adapts to your frontend project",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "bootstrap": "echo 'Bootstrap will be triggered by OpenCode agent'"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "automation",
+    "agent",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0"
+  }
+}

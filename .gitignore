@@ -1,0 +1,15 @@
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Context files (optional - see README for git strategy)
+# .context/
+
+# Reports are generated, can be ignored
+reports/*.json
+reports/*.html
+
+# OS
+.DS_Store

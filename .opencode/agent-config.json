@@ -1,0 +1,80 @@
+{
+  "name": "portable-e2e-testing-agent",
+  "version": "1.0.0",
+  "description": "Portable E2E testing agent that learns and adapts to your frontend project",
+  
+  "mode": "portable",
+  
+  "learning": {
+    "enabled": true,
+    "context_dir": "../.context",
+    "auto_update_context": true,
+    "learn_from_executions": true,
+    "track_patterns": true
+  },
+  
+  "target_app": {
+    "auto_detect": true,
+    "scan_patterns": ["../../src/**/*", "../../app/**/*", "../../components/**/*"],
+    "ignore_patterns": ["**/node_modules/**", "**/*.test.*", "**/*.spec.*", "**/dist/**", "**/build/**"]
+  },
+  
+  "bootstrap": {
+    "on_first_run": true,
+    "detect_framework": true,
+    "map_components": true,
+    "analyze_routing": true,
+    "scan_apis": false
+  },
+  
+  "skills": {
+    "bootstrap-project": {
+      "enabled": true,
+      "auto_trigger": "on_first_run"
+    },
+    "create-test": {
+      "enabled": true,
+      "requires_context": true
+    },
+    "add-testids": {
+      "enabled": true,
+      "update_context": true
+    },
+    "generate-report": {
+      "enabled": true,
+      "include_insights": true
+    },
+    "update-context": {
+      "enabled": true,
+      "schedule": "on_demand"
+    },
+    "analyze-component": {
+      "enabled": true,
+      "deep_analysis": true
+    }
+  },
+  
+  "context_tracking": {
+    "components": true,
+    "patterns": true,
+    "test_history": true,
+    "performance_metrics": true,
+    "learned_insights": true
+  },
+  
+  "patterns": {
+    "selector_strategy": "data-testid-preferred",
+    "test_structure": "page-object-model",
+    "naming_convention": {
+      "tests": "{feature}-{action}.spec.ts",
+      "page_objects": "{page}.page.ts"
+    }
+  },
+  
+  "autonomy": {
+    "level": "semi-autonomous",
+    "can_modify_tests": true,
+    "can_modify_app": "ask-first",
+    "can_run_tests": true
+  }
+}
