@@ -43,7 +43,13 @@ npx playwright install
 Abre OpenCode en tu proyecto y dile:
 
 ```
-"Analiza el proyecto"
+"Analiza el proyecto para testing"
+```
+
+o más específico:
+
+```
+"Bootstrap e2e testing"
 ```
 
 El agente va a:
@@ -173,7 +179,7 @@ El agente va a:
 
 | Lo que quieres hacer | Qué decirle al agente |
 |---------------------|----------------------|
-| Primera vez en el proyecto | `"Analiza el proyecto"` |
+| Primera vez en el proyecto | `"Analiza el proyecto para testing"` o `"Bootstrap e2e testing"` |
 | Crear tests nuevos | `"Analiza y crea tests para [feature]"` |
 | Agregar data-testid | `"Agrega data-testid a [componente]"` |
 | Ver cobertura | `"Genera reporte de cobertura"` |
@@ -579,7 +585,7 @@ O uno por uno:
 
 2. **Abre OpenCode y di:**
    ```
-   "Analiza el proyecto"
+   "Analiza el proyecto para testing"
    ```
 
 3. **Escribe tu primera spec:**
@@ -624,7 +630,7 @@ MIT - Usa esto como quieras
 **¿Listo para dejar de escribir tests manualmente?**
 
 ```
-"Analiza el proyecto"
+"Analiza el proyecto para testing"
 ```
 
 🤖 El agente está listo para ayudarte.

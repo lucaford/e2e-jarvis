@@ -2,11 +2,11 @@
 skill: create-test
 version: 1.0
 triggers:
-  - "crea test*"
-  - "genera test*"
-  - "automatiza*"
-  - "implementa test*"
-  - "escribe test*"
+  - "crea tests e2e para*"
+  - "genera tests para*"
+  - "analiza y crea tests para*"
+  - "implementa tests e2e para*"
+  - "escribe tests para*"
 input_required: test-spec markdown file
 requires_context: true
 ---

@@ -2,10 +2,11 @@
 skill: bootstrap-project
 version: 1.0
 triggers:
-  - "analiza el proyecto"
-  - "bootstrap"
-  - "inicializa contexto"
-  - "escanea la aplicación"
+  - "analiza el proyecto para testing"
+  - "analiza el proyecto para e2e"
+  - "bootstrap e2e testing"
+  - "inicializa el agente de testing"
+  - "escanea la aplicación para tests"
 priority: critical
 auto_trigger: on_first_run
 ---
