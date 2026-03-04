@@ -23,8 +23,8 @@ Imagina tener un QA Engineer experto que:
 ## Instalación Rápida
 
 ```bash
-# 1. Copia esta carpeta a tu proyecto
-cp -r e2e-testing /tu-proyecto/
+# 1. Clona esta carpeta a tu proyecto
+git clone git@github.com:lucaford/e2e-jarvis.git
 
 # 2. Instala dependencias
 cd /tu-proyecto/e2e-testing
